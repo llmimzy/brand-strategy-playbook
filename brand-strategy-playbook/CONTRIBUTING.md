@@ -1,0 +1,3 @@
+# Contribution guidance
+
+Propose one clearly scoped change at a time. For new frameworks, record origin, method status, decision question, procedure, outputs, hypothetical example, validation, pitfalls and references. For evidence updates, record date, population, denominator, method and limitations. Never add private client data, identifiable research transcripts or unlicensed creative assets. Do not imply endorsement by named authors. Preserve contradictory results and distinguish adaptations from originals. Run the tests before submitting changes. Licence selection is reserved for the repository owner.

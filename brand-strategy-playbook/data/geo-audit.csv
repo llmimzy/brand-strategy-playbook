@@ -1,0 +1,4 @@
+prompt_id,platform,run_date,replicate,brand_mentioned,brand_cited,factual_claims,correct_claims
+P01,synthetic platform,2026-12-04,1,1,1,3,2
+P01,synthetic platform,2026-12-04,2,0,0,0,0
+P02,synthetic platform,2026-12-04,1,1,0,2,2

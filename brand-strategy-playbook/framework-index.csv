@@ -1,0 +1,30 @@
+id,framework,discipline,method_status,path,source_ids
+01,Brand Universe Framework,Worldbuilding,Practitioner synthesis,frameworks/01-brand-universe-framework.md,"S06,S15"
+02,Kapferer’s Brand Identity Prism,Identity systems,Established conceptual model,frameworks/02-kapferer-s-brand-identity-prism.md,S01
+03,Laddering Approach,Consumer intelligence,Established qualitative research method,frameworks/03-laddering-approach.md,S02
+04,Challenger Brand Framework,Competitive differentiation,Established practitioner framework,frameworks/04-challenger-brand-framework.md,S03
+05,Distinctive Brand Assets,Identity systems,Evidence-based measurement approach,frameworks/05-distinctive-brand-assets.md,S04
+06,Brand Compass,Commercial strategy,Practitioner synthesis,frameworks/06-brand-compass.md,S05
+07,Functional Metaphors,Strategic semiotics,Practitioner synthesis informed by conceptual metaphor,frameworks/07-functional-metaphors.md,S07
+08,Organisational Metaphors,Ecosystems and organisation,Established conceptual lens,frameworks/08-organisational-metaphors.md,S08
+09,Playful and Counter-Category,Creative direction,Practitioner synthesis,frameworks/09-playful-and-counter-category.md,"S06,S09"
+10,Ecosystems and Regenerative Models,Ecosystems and organisation,Emerging practice / synthesis,frameworks/10-ecosystems-and-regenerative-models.md,"S10,S11"
+11,Adaptive and Positioning Playbook,Adaptive management,Practitioner synthesis,frameworks/11-adaptive-and-positioning-playbook.md,"S12,S13"
+12,Customer-Based Brand Equity,Commercial strategy,Established conceptual model,frameworks/12-customer-based-brand-equity.md,S14
+13,Aaker Brand Vision Model,Identity systems,Established conceptual model,frameworks/13-aaker-brand-vision-model.md,S05
+14,Jobs to Be Done,Consumer intelligence,Established research tradition,frameworks/14-jobs-to-be-done.md,S16
+15,Cultural Branding,Worldbuilding,Established theoretical approach,frameworks/15-cultural-branding.md,S06
+16,Category Entry Points,Consumer intelligence,Evidence-based measurement approach,frameworks/16-category-entry-points.md,S04
+17,Competitive Positioning,Competitive differentiation,Established practitioner approach,frameworks/17-competitive-positioning.md,S17
+18,Blue Ocean Strategy,Competitive differentiation,Established practitioner framework,frameworks/18-blue-ocean-strategy.md,S18
+19,Brand Archetypes,Identity systems,Practitioner adaptation of archetypal theory,frameworks/19-brand-archetypes.md,S19
+20,The Long and the Short of It,Commercial strategy,Empirical practitioner research,frameworks/20-the-long-and-the-short-of-it.md,S20
+21,Brand Relationship Spectrum,Identity systems,Established conceptual model,frameworks/21-brand-relationship-spectrum.md,S21
+22,Double Diamond,Creative direction,Established design methodology,frameworks/22-double-diamond.md,S22
+23,Three Horizons,Commercial strategy,Established practitioner framework,frameworks/23-three-horizons.md,S23
+24,Value Proposition Canvas,Commercial strategy,Established practitioner framework,frameworks/24-value-proposition-canvas.md,S24
+25,COM-B Behavioural Model,Consumer intelligence,Established behavioural science model,frameworks/25-com-b-behavioural-model.md,S25
+26,Strategic Semiotics,Strategic semiotics,Established research discipline,frameworks/26-strategic-semiotics.md,"S07,S06"
+27,Brand Salience and Mental Availability,Commercial strategy,Evidence-based research tradition,frameworks/27-brand-salience-and-mental-availability.md,"S04,S26"
+28,Generative Engine Optimisation (GEO),AI brand intelligence,Emerging research and practice,frameworks/28-generative-engine-optimisation-geo.md,"S27,S28"
+29,Circular and Systemic Design,Ecosystems and organisation,Established design practice / synthesis,frameworks/29-circular-and-systemic-design.md,"S10,S11"
